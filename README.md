@@ -2,7 +2,7 @@
 
 ### `$ whoami`
 
-Senior Software Engineer @ Lulububu, tucked away in South Germany. Writing code since 2005 and never really stopped. Into hobby gamedev, hardware, reverse engineering, and hoarding more data than any reasonable person should. Boomer shooters only.
+Senior Software Engineer @ [Lulububu](https://lulububu.de/), tucked away in South Germany. Writing code since 2005 and never really stopped. Into hobby gamedev, hardware, reverse engineering, and hoarding more data than any reasonable person should. Boomer shooters only.
 
 ### `$ cat ~/links`
 
