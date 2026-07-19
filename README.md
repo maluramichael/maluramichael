@@ -1,14 +1,20 @@
-# 👋 Hi, I'm Michael
+[![Michael Malura — making weird software since 2005](https://malura.de/sig.svg)](https://malura.de)
 
-## Senior Software Developer from South Germany
+### `$ whoami`
 
-14 years of turning coffee into code ☕ → 💻
+Senior Software Engineer @ Lulububu, tucked away in South Germany. Writing code for real since 2005, when a 15-year-old me landed his first internship and never really stopped. Into hobby gamedev, hardware, reverse engineering, and hoarding more data than any reasonable person should. Boomer shooters only.
 
-[🌐 Website](https://malura.de) • [📝 Blog](https://malura.de/blog) • [🚀 Projects](https://malura.de/projects) • [🐦 X](https://x.com/devnetik)
+### `$ ls ~/projects`
 
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
+- **[ra-input-markdown](https://github.com/maluramichael/ra-input-markdown)** — Markdown editor for react-admin (9k+ npm downloads)
+- **[dll-proxy-generator](https://github.com/maluramichael/dll-proxy-generator)** — a proxy DLL that sits between a game and the original DLL
+- **[py-sma-modbus](https://github.com/maluramichael/py-sma-modbus)** — Python library for SMA inverters
+- **[awesome-secret-of-evermore](https://github.com/maluramichael/awesome-secret-of-evermore)** — everything worth knowing about the SNES classic
+
+More over at [malura.de/projects](https://malura.de/projects).
+
+### `$ cat ~/links`
+
+[Website](https://malura.de) · [Blog](https://malura.de/blog) · [Projects](https://malura.de/projects) · [X](https://x.com/devnetik)
+
+<sub>The banner up top is served live from malura.de and reshuffles my music, films and boomer shooters on every load. Best viewed in Netscape Navigator 4.0 @ 1024×768.</sub>
