@@ -1,3 +1,9 @@
+<!-- links:start -->
+[![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=github-profile)
+[![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=github-profile)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=github-profile)
+<!-- links:end -->
+
 [![Michael Malura — making weird software since 2005](https://malura.de/sig.svg)](https://malura.de)
 
 ### `$ whoami`
